@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="white"/>
+  <path d="M40 80 H160 V120 H40 Z" fill="#86BC25"/>
+  <text x="100" y="110" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="white">Deloitte</text>
+</svg>
